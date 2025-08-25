@@ -1,0 +1,21 @@
+# 开发环境
+venv/
+.venv/
+.vscode/
+.idea/
+
+# 运行时文件
+*.pyc
+_pycache_/
+
+# 数据文件
+data/
+notebooks/*.data
+
+# 日志
+*.log
+logs/
+
+# 敏感信息
+*.env
+*.secret

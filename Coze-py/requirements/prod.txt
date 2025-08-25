@@ -1,0 +1,4 @@
+# 生产依赖
+-r base.txt
+gunicorn>=20.0.0
+uvloop>=0.17.0

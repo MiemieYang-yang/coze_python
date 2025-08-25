@@ -1,0 +1,6 @@
+# 基础依赖
+fastapi>=0.95.0
+langchain>=0.0.200
+openai>=0.27.0
+pydantic>=1.10.0
+numpy>=1.24.0

@@ -1,0 +1,17 @@
+# 现代项目配置
+[project]
+name = "Coze_py"
+version = "0.1.0"
+description = "Python implementation of Coze functionality"
+authors = [{name = "Willow", email=""}]
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+packages = ["src"]
+
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages]
+find = {}   # 启用自动包发现
